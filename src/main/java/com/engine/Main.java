@@ -1,5 +1,6 @@
 package com.engine;
 
+import com.engine.asset.ResourceLoader;
 import com.engine.core.Layer;
 import com.engine.core.LayerStack;
 import com.engine.core.Log;
@@ -29,6 +30,7 @@ public class Main {
 
     static void main() {
         Log.info("Engine iniciando...");
+        Log.info("Recurso: "+ ResourceLoader.readText("/shaders/hello.txt").trim());
 
         LayerStack stack = new LayerStack();
         stack.push(new PrintLayer("Game"));
